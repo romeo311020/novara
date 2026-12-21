@@ -82,16 +82,16 @@ if (contactForm) {
 const translations = {
   en: {
     navHome:"Home",navProjects:"Projects",navServices:"Services",navContact:"Contact",
-    homeEyebrow:"CODE × DESIGN × CREATIVITY",homeIntro:"Hello, I'm",homeRole:"Web Developer & Graphic Designer",
+    homeEyebrow:"CODE × DESIGN × CREATIVITY",homeIntro:"Welcome to",homeRole:"Digital Creative Studio",
     homeDesc:"I combine software thinking with visual creativity to turn ideas into distinctive, fast, and user-friendly digital experiences.",
-    homeWork:"Explore my work",homeContact:"Let's talk",aboutTitle:"A developer's mindset,<br>a designer's eye.",aboutText:"I build practical websites and strong visual identities, from planning to the final details.",
+    homeWork:"Explore our work",homeContact:"Start a project",aboutTitle:"A developer's mindset,<br>a designer's eye.",aboutText:"I build practical websites and strong visual identities, from planning to the final details.",
     projectTitle:"Ideas made real.",serviceTitle:"Services that turn ideas into polished work.",contactTitle:"Let's start something new."
   },
   ar: {
-    navHome:"الرئيسية",navProjects:"أعمالي",navServices:"خدماتي",navContact:"تواصل معي",
+    navHome:"الرئيسية",navProjects:"مشاريعنا",navServices:"خدماتنا",navContact:"تواصل معنا",
     homeEyebrow:"البرمجة × التصميم × الإبداع",homeIntro:"أهلًا، أنا",homeRole:"مطور مواقع ومصمم جرافيك",
     homeDesc:"بجمع بين التفكير البرمجي والحس البصري عشان أحوّل الأفكار لتجارب رقمية مميزة، سريعة، وسهلة الاستخدام.",
-    homeWork:"استكشف أعمالي",homeContact:"خلينا نتكلم",aboutTitle:"تقنية بعقلية مطور،<br>وتفاصيل بعين مصمم.",aboutText:"مهتم ببناء مواقع عملية وشكل بصري قوي، من أول الفكرة والتخطيط لحد تجربة المستخدم والتفاصيل النهائية.",
+    homeWork:"استكشف مشاريعنا",homeContact:"خلينا نتكلم",aboutTitle:"تقنية بعقلية مطور،<br>وتفاصيل بعين مصمم.",aboutText:"مهتم ببناء مواقع عملية وشكل بصري قوي، من أول الفكرة والتخطيط لحد تجربة المستخدم والتفاصيل النهائية.",
     projectTitle:"أفكار أصبحت واقعًا.",serviceTitle:"خدمات بتبدأ بفكرة، وتنتهي بشغل متقن.",contactTitle:"خلينا نبدأ حاجة جديدة."
   }
 };
@@ -102,7 +102,7 @@ function setLanguage(lang) {
   $$(".lang-toggle").forEach(btn => { btn.textContent = lang === "ar" ? "EN" : "عربي"; btn.setAttribute("aria-label", lang === "ar" ? "Switch to English" : "التبديل إلى العربية"); });
   try { localStorage.setItem("romanyPortfolioLanguage", lang); } catch (_) {}
   // The complete page layouts remain Arabic by default. This toggles layout direction and the key shared navigation.
-  const labels = lang === "en" ? ["Home","Projects","Services","Contact"] : ["الرئيسية","أعمالي","خدماتي","تواصل معي"];
+  const labels = lang === "en" ? ["Home","Projects","Services","Contact"] : ["الرئيسية","مشاريعنا","خدماتنا","تواصل معنا"];
   $$(".main-nav a").forEach((a, i) => { if (labels[i]) a.textContent = labels[i]; });
 }
 $$(".lang-toggle").forEach(btn => btn.addEventListener("click", () => {
