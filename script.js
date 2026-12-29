@@ -53,7 +53,7 @@ filterButtons.forEach(button => button.addEventListener("click", () => {
 const serviceSelect = $("#service");
 if (serviceSelect) {
   const key = new URLSearchParams(window.location.search).get("service");
-  const map = {web:"تطوير موقع",design:"تصميم جرافيك",uiux:"واجهة UI / UX",branding:"هوية بصرية"};
+  const map = {web:"تطوير موقع",design:"تصميم جرافيك",uiux:"واجهة UI / UX",branding:"هوية بصرية",software:"تطبيق أو حل رقمي",media:"مونتاج ومحتوى مرئي"};
   if (map[key]) serviceSelect.value = map[key];
 }
 const contactForm = $("#contactForm");
@@ -62,7 +62,7 @@ if (contactForm) {
     event.preventDefault();
     const data = new FormData(contactForm);
     const body = [
-      "أهلًا روماني، عندي استفسار بخصوص مشروع.",
+      "مرحبًا NOVARA، لدي استفسار بخصوص مشروع.",
       "",
       `الاسم: ${data.get("name")}`,
       `وسيلة التواصل: ${data.get("reply") || "لم يحدد"}`,
@@ -74,7 +74,7 @@ if (contactForm) {
     const whatsappUrl = `https://wa.me/201027675035?text=${encodeURIComponent(body)}`;
     const note = $("#formNote");
     if (note) note.textContent = "هيتم فتح واتساب برسالة جاهزة. راجع التفاصيل واضغط إرسال داخل واتساب.";
-    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    window.location.href = whatsappUrl;
   });
 }
 

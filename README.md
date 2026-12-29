@@ -1,23 +1,26 @@
 # NOVARA — Digital Creative Studio
 
-Company website rebuilt from the former personal portfolio using plain HTML, CSS and JavaScript.
+A multi-page company website based on the supplied original portfolio project.
+Built with plain HTML, CSS and JavaScript to keep deployment simple and low-cost.
 
 ## Pages
-- `index.html` — NOVARA company landing page
-- `projects.html` — selected work and project showcase
-- `services.html` — company services
-- `contact.html` — project inquiry form (opens WhatsApp)
+- `index.html` — company homepage
+- `services.html` — services
+- `projects.html` — selected work
+- `contact.html` — project inquiry form
 - `admin.html` — Supabase-protected project dashboard
 
-## Existing integrations
-The original Supabase project configuration, project database, authentication, and project publishing workflow are retained. Review `supabase-config.js` before publishing and keep only the public anon/publishable key in browser code. Never expose a service-role key.
+## Responsive work
+The layout includes dedicated tablet and mobile breakpoints, a collapsible mobile navigation, stacked service/project/contact layouts, accessible touch targets, and reduced-motion handling. Browser zoom is not disabled.
 
-## Publish
-Upload the contents of this folder to the root of the GitHub repository, then configure GitHub Pages to deploy from `main` and `/(root)`. Vercel can also deploy this static project.
+## Integrations
+The original Supabase project settings, project table integration, and admin authentication are retained. Keep only a public anon/publishable key in `supabase-config.js`; never expose a service-role key.
 
-## Before launch
-- Replace the WhatsApp number and contact details with official NOVARA business contacts.
-- Replace personal social links with company social accounts.
-- Review all portfolio projects and label concepts or work-in-progress items accurately.
-- Add confirmed team members only; do not publish fictional staff profiles.
-- Set Supabase Auth Site URL and allowed redirect URLs to the final production domain.
+## Before publishing
+- Confirm that the WhatsApp number and email are the correct official NOVARA contacts.
+- Replace the Instagram destination with the actual company account.
+- Review project descriptions, status, and links for accuracy.
+- Set the Supabase Auth Site URL and redirect URLs to the production domain.
+
+## Deployment
+Upload the contents of this folder to the root of the GitHub repository, or deploy the folder with Vercel. For GitHub Pages, select the `main` branch and `/(root)`.
