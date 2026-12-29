@@ -20,6 +20,15 @@ A multi-page company website built with plain HTML, CSS and JavaScript for strai
 The supplied Supabase configuration, project data integration, and admin authentication are retained.
 Only a public anon/publishable key belongs in `supabase-config.js`; never expose a service-role key.
 
+## Production URL and Supabase Auth
+
+Production website: https://novara-eight-roan.vercel.app/
+
+In Supabase Dashboard → Authentication → URL Configuration:
+- Set Site URL to `https://novara-eight-roan.vercel.app/`
+- Add `https://novara-eight-roan.vercel.app/**` to Redirect URLs (or add the exact `https://novara-eight-roan.vercel.app/admin.html` redirect URL).
+- Keep the existing Supabase Project URL and public anon/publishable key in `supabase-config.js`. The Vercel website URL is not a Supabase Project URL.
+
 ## Before public launch
 - Confirm that the WhatsApp number and email are the intended NOVARA business contacts.
 - Add the official Instagram/social profile URL when available.

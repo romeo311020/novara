@@ -68,14 +68,14 @@ values
   ('romeo', 'ROMEO LIVE TV', 'تجربة ويب مستوحاة من منصات المحتوى والترفيه، مع اهتمام بالهوية البصرية وتنظيم الأقسام.', 'web', 'MEDIA / WEB', 'ROMEO LIVE TV', 'cover-romeo', array['Web Design', 'Media', 'Branding'], 'https://romeo311020.github.io/romeo-live-tv-31/', 'https://github.com/romeo311020/romeo-live-tv-31', '', 2),
   ('mina-diad', 'منصة مستر مينا دياب', 'منصة تعليمية مخصصة لعرض المحتوى وتنظيم تجربة الطالب.', 'web', 'EDUCATION / MATH', 'M²', 'cover-math', array['Education', 'Mathematics', 'Web Platform'], 'https://romeo311020.github.io/mina-diad/', '', '', 3),
   ('educational-path', 'منصة مسارك التعليمي', 'مشروع تعليمي لتنظيم المسار الدراسي والوصول إلى المحتوى حسب احتياجات الطالب. المنصة حاليًا تحت الصيانة.', 'web', 'EDUCATION / PLATFORM', 'مسارك.', 'cover-path', array['Education', 'Learning Path', 'In Maintenance'], 'https://romeo311020.github.io/Your-educational-path-/', '', '', 4),
-  ('portfolio', 'الهوية الشخصية', 'حضور رقمي يجمع البرمجة والتصميم، ويعرض المهارات والمشاريع بطريقة واضحة ومتناسقة.', 'design', 'PERSONAL BRAND', '<RG/>', 'cover-brand', array['Visual Identity', 'Portfolio', 'UI / UX'], 'https://romany-profile.vercel.app/', 'https://github.com/romeo311020/romany-garges-portfolio', '', 5),
+  ('portfolio', 'الهوية الشخصية', 'حضور رقمي يجمع البرمجة والتصميم، ويعرض المهارات والمشاريع بطريقة واضحة ومتناسقة.', 'design', 'PERSONAL BRAND', '<RG/>', 'cover-brand', array['Visual Identity', 'Portfolio', 'UI / UX'], 'https://novara-eight-roan.vercel.app/', 'https://github.com/romeo311020/romany-garges-portfolio', '', 5),
   ('noura-market', 'نُورَا MARKET', 'تصور تجريبي لواجهة متجر إلكتروني للمنتجات المحلية، يركز على سهولة اكتشاف المنتجات وتجربة شراء واضحة. Concept غير منفذ بعد.', 'web', 'CONCEPT / E-COMMERCE', 'نُورَا', 'cover-concept-market', array['Concept', 'E-commerce', 'UI / UX'], '', '', '', 6),
   ('darb-travel', 'دَرْب', 'تصور تجريبي لمنصة رحلات ثقافية داخل مصر، تعرض المسارات والأماكن والتفاصيل العملية للزيارة. Concept غير منفذ بعد.', 'web', 'CONCEPT / CULTURE', 'دَرْب', 'cover-concept-travel', array['Concept', 'Travel', 'Web Design'], '', '', '', 7),
   ('flow-finance', 'FLOW FINANCE', 'تصور تجريبي للوحة متابعة مصروفات شخصية، مع عرض مبسط للميزانية والإنفاق الشهري. Concept غير منفذ بعد.', 'web', 'CONCEPT / DASHBOARD', 'FLOW', 'cover-concept-flow', array['Concept', 'Dashboard', 'Data UI'], '', '', '', 8)
 on conflict (slug) do nothing;
 
 update public.projects
-set preview_url = 'https://romany-profile.vercel.app/',
+set preview_url = 'https://novara-eight-roan.vercel.app/',
     source_url = 'https://github.com/romeo311020/romany-garges-portfolio'
 where slug = 'portfolio';
 

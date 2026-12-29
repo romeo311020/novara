@@ -32,7 +32,7 @@
   }
 
   function getRecoveryRedirectUrl() {
-    const url = new URL("admin.html", window.location.origin);
+    const url = new URL("admin.html", "https://novara-eight-roan.vercel.app");
     url.searchParams.set("reset-password", "1");
     return url.toString();
   }
