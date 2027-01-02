@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://novara-eight-roan.vercel.app/sitemap.xml
